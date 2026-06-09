@@ -2,6 +2,8 @@
 
 An end-to-end customer intelligence pipeline that transforms Chewy YouTube comments into executive-ready insights using NLP, Hugging Face transformers, BERTopic, emotion detection, Gemini, and agentic AI workflows.
 
+[Live Demo](https://chewy-customer-intelligence-ai-tbgkshzffhxgvh7vietnsu.streamlit.app/)
+
 ## Overview
 
 Customer feedback is scattered across public social channels and is difficult to review manually at scale.
@@ -130,6 +132,8 @@ The Streamlit dashboard visualizes:
 - Topic distribution
 - Sample customer comments
 - AI-generated report output
+
+**Live app:** [Open the Streamlit dashboard](https://chewy-customer-intelligence-ai-tbgkshzffhxgvh7vietnsu.streamlit.app/)
 
 ## Screenshots
 
