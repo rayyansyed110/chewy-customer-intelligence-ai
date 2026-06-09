@@ -1,0 +1,26 @@
+Customer Insight Agent
+
+Customer pain points:
+- Product Assembly & Setup: 57 comments, 38.6% negative
+- Pet Pharmacy & Medication: 71 comments, 35.2% negative
+- Pet Care Education: 204 comments, 33.8% negative
+- Website Experience: 12 comments, 33.3% negative
+
+Customer praise points:
+- General Conversation: 1943 positive comments (55.4% positive share)
+- Brand Advocacy: 166 positive comments (59.5% positive share)
+- Customer Service & Help: 116 positive comments (88.5% positive share)
+- Pet Care Education: 70 positive comments (34.3% positive share)
+
+Emerging concerns:
+- Product Assembly & Setup is showing a 38.6% negative rate across 57 comments
+- Pet Pharmacy & Medication is showing a 35.2% negative rate across 71 comments
+- Pet Care Education is showing a 33.8% negative rate across 204 comments
+
+Emotion mix:
+- joy: 1467
+- anger: 244
+- sadness: 226
+- fear: 108
+- surprise: 474
+- neutral: 1648

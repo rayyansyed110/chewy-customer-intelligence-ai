@@ -1,0 +1,21 @@
+Topic Analyst
+
+Top customer discussion themes:
+- Topic 0: General Conversation | ['the', 'to', 'this', 'and', 'commercial', 'dog', 'is', 'my', 'of', 'cat']
+- Topic -1: General Conversation | ['and', 'to', 'the', 'my', 'you', 'is', 'for', 'of', 'it', 'this']
+- Topic 1: Content & Creative | ['actor', 'who', 'voice', 'the', 'actors', 'dad', 'know', 'is', 'guy', 'whos']
+- Topic 2: Customer Service & Help | ['you', 'for', 'thank', 'helping', 'god', 'bless', 'beautiful', 'your', 'so', 'all']
+- Topic 3: Pet Care Education | ['fish', 'tank', 'water', 'clean', 'plants', 'alexis', 'filter', 'the', 'scrub', 'aquarium']
+- Topic 4: Pet Care Education | ['nails', 'nail', 'trim', 'to', 'the', 'cut', 'dogs', 'her', 'it', 'hair']
+- Topic 5: Pet Food & Products | ['chickens', 'eggs', 'chicken', 'fluffy', 'have', 'rooster', 'are', 'coop', 'silkies', 'theyre']
+- Topic 6: Pet Pharmacy & Medication | ['pill', 'pills', 'to', 'cat', 'the', 'give', 'cats', 'my', 'for', 'had']
+
+Largest business themes by comment volume:
+- General Conversation: 3507 comments, negative rate 19.2%
+- Brand Advocacy: 279 comments, negative rate 14.7%
+- Pet Care Education: 204 comments, negative rate 33.8%
+- Content & Creative: 131 comments, negative rate 9.9%
+- Customer Service & Help: 131 comments, negative rate 6.1%
+- Pet Pharmacy & Medication: 71 comments, negative rate 35.2%
+- Product Assembly & Setup: 57 comments, negative rate 38.6%
+- Pet Food & Products: 47 comments, negative rate 19.1%

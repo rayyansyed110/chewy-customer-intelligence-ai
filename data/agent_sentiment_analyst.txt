@@ -1,0 +1,20 @@
+Sentiment Analyst
+
+Overall: 4439 business-labeled comments.
+Positive: 2388 (53.8%)
+Neutral: 1185 (26.7%)
+Negative: 866 (19.5%)
+
+Most negative business areas:
+- Product Assembly & Setup: 22 negative comments (38.6% negative rate)
+- Pet Pharmacy & Medication: 25 negative comments (35.2% negative rate)
+- Pet Care Education: 69 negative comments (33.8% negative rate)
+- Website Experience: 4 negative comments (33.3% negative rate)
+- General Conversation: 675 negative comments (19.2% negative rate)
+
+Most positive business areas:
+- Customer Service & Help: 116 positive comments (88.5% positive share)
+- Brand Advocacy: 166 positive comments (59.5% positive share)
+- General Conversation: 1943 positive comments (55.4% positive share)
+- Pet Food & Products: 22 positive comments (46.8% positive share)
+- Pet Care Education: 70 positive comments (34.3% positive share)
