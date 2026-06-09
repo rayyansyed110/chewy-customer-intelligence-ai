@@ -220,6 +220,43 @@ pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
 
+## Deploy The Dashboard
+
+You can deploy the full dashboard from GitHub using Streamlit Community Cloud.
+
+### Option 1: Run the dashboard directly
+
+- Connect your GitHub repository to Streamlit Cloud.
+- Set the app file path to `dashboard/app.py`.
+- Add your secrets or API keys in the Streamlit Cloud settings.
+
+### Option 2: Use the root launcher
+
+- Run `streamlit run streamlit_app.py` locally.
+- Use `streamlit_app.py` as the main entrypoint in deployment if you prefer a top-level file.
+
+### Recommended deployment files
+
+- `dashboard/app.py`
+- `requirements.txt`
+- `.gitignore`
+- `assets/`
+- `reports/`
+
+### What to include in GitHub
+
+- The complete dashboard source code
+- The generated reports and screenshots
+- The README instructions
+- Dependency list in `requirements.txt`
+
+### What to keep out of GitHub
+
+- `.env`
+- API keys
+- `venv/`
+- Temporary cache files
+
 ## How To Use
 
 1. Clone the repository.
