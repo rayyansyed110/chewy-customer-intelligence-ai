@@ -243,6 +243,8 @@ You can deploy the full dashboard from GitHub using Streamlit Community Cloud.
 - `assets/`
 - `reports/`
 
+`requirements.txt` is intentionally kept small so Streamlit Cloud only installs the packages needed to run the dashboard.
+
 ### What to include in GitHub
 
 - The complete dashboard source code
